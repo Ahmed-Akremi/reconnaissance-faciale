@@ -1,0 +1,17 @@
+{
+  "created": "2026-02-08T06:09:51.835974",
+  "model_type": "CNN",
+  "img_size": 48,
+  "emotions": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "training_completed": "2026-02-08T06:50:55.622890",
+  "final_accuracy": 0.605559229850769,
+  "final_val_accuracy": 0.630955696105957
+}
